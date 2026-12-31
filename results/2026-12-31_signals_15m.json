@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "time_utc": "2026-12-31T15:02:22Z",
+    "timezone": "America/New_York",
+    "timeframe": "15m",
+    "pairs_scanned": 15,
+    "pairs_skipped": 0,
+    "last_closed_candle_utc": "2026-12-31T15:00:00Z",
+    "incomplete_candle": false
+  },
+  "setups": [
+    {
+      "symbol": "NVDABUSDT",
+      "side": "short",
+      "status": "approach",
+      "ref_high": 136.74,
+      "ref_low": 135.05,
+      "ref_type": "09:00_ny_hour",
+      "sweep_level": 0,
+      "sweep_time_ny": null,
+      "sweep_extreme": 0,
+      "displacement_time": null,
+      "bms_time": null,
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "11:00",
+      "note": "قیمت به سقف مرجع نزدیک است ولی هنوز sweep نشده؛ ستاپ مقدماتی است."
+    },
+    {
+      "symbol": "UUSDT",
+      "side": "short",
+      "status": "approach",
+      "ref_high": 1.00057,
+      "ref_low": 1.00054,
+      "ref_type": "09:00_ny_hour",
+      "sweep_level": 0,
+      "sweep_time_ny": null,
+      "sweep_extreme": 0,
+      "displacement_time": null,
+      "bms_time": null,
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "11:00",
+      "note": "قیمت به سقف مرجع نزدیک است ولی هنوز sweep نشده؛ ستاپ مقدماتی است."
+    }
+  ],
+  "disclaimer": "بازار مالی ریسک دارد و قطعیت نیست؛ این فقط یک سیگنال است و مسولیت استفاده از آن بدون تحلیل شخصی بعهده خود شماست"
+}
