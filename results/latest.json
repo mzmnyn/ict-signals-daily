@@ -1,22 +1,22 @@
 {
-  "generated_utc": "2026-12-31T15:15:35Z",
+  "generated_utc": "2026-12-31T15:30:31Z",
   "timezone": "America/New_York",
   "timeframes": {
     "15m": {
       "file": "results/2026-12-31_signals_15m.json",
       "meta": {
         "date": "2026-12-31",
-        "time_utc": "2026-12-31T15:15:35Z",
+        "time_utc": "2026-12-31T15:30:31Z",
         "timezone": "America/New_York",
         "timeframe": "15m",
         "pairs_scanned": 15,
         "pairs_skipped": 0,
-        "last_closed_candle_utc": "2026-12-31T15:15:00Z",
+        "last_closed_candle_utc": "2026-12-31T15:30:00Z",
         "incomplete_candle": false
       },
       "counts": {
         "valid": 0,
-        "near": 5,
+        "near": 10,
         "approach": 0
       },
       "valid_setups": [],
@@ -30,6 +30,18 @@
           "side": "long"
         },
         {
+          "symbol": "DOGEUSDT",
+          "side": "long"
+        },
+        {
+          "symbol": "ENAUSDT",
+          "side": "long"
+        },
+        {
+          "symbol": "ETHUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "NEARUSDT",
           "side": "long"
         },
@@ -39,6 +51,14 @@
         },
         {
           "symbol": "STRKUSDT",
+          "side": "long"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "side": "long"
+        },
+        {
+          "symbol": "XRPUSDT",
           "side": "long"
         }
       ],
