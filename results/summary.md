@@ -1,6 +1,6 @@
 # خلاصه گزارش ICT
 
-- **زمان به‌روزرسانی:** 2026-12-31T15:30:31Z UTC | 2026-12-31 10:30 به وقت نیویورک
+- **زمان به‌روزرسانی:** 2026-12-31T15:45:36Z UTC | 2026-12-31 10:45 به وقت نیویورک
 - **مرجع ۱۵ دقیقه:** سقف/کف ۰۹:۰۰ تا ۱۰:۰۰ نیویورک؛ پنجره ورود ۱۰:۰۰ تا ۱۱:۰۰ نیویورک
 - **مرجع ۴ ساعته:** سقف/کف روز قبل (UTC)؛ نام فایل بر اساس تاریخ UTC روز جاری است
 - **زمان‌ها:** به وقت نیویورک و برابر زمان شروع کندل هستند. **RR:** نسبت سود تا TP1 به ریسک تا حد ضرر.
@@ -8,9 +8,9 @@
 
 ## تایم‌فریم 15m — `results/2026-12-31_signals_15m.json`
 - **تاریخ:** 2026-12-31 | **جفت‌های بررسی‌شده:** 15 | **ردشده:** 0
-- **Valid:** 0 | **Near:** 10 | **Approach:** 0
+- **Valid:** 0 | **Near:** 13 | **Approach:** 0
 - **Valid:** هیچ ستاپ validی تأیید نشد.
-- **Near:** BNBUSDT (long)، BTCUSDT (long)، DOGEUSDT (long)، ENAUSDT (long)، ETHUSDT (long)، NEARUSDT (long)، SOLUSDT (long)، STRKUSDT (long)، SUIUSDT (long)، XRPUSDT (long)
+- **Near:** BNBUSDT (long)، BTCUSDT (long)، DOGEUSDT (long)، ENAUSDT (long)، ETHUSDT (long)، NEARUSDT (long)، NVDABUSDT (long)، SOLUSDT (long)، SOXLBUSDT (long)، STRKUSDT (long)، SUIUSDT (long)، TAOUSDT (long)، XRPUSDT (long)
 - **Approach:** —
 
 ## تایم‌فریم 4h — `results/2026-12-31_signals_4h.json`
