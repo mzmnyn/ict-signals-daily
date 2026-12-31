@@ -1,12 +1,12 @@
 {
   "meta": {
     "date": "2026-12-31",
-    "time_utc": "2026-12-31T15:05:44Z",
+    "time_utc": "2026-12-31T16:00:30Z",
     "timezone": "America/New_York",
     "timeframe": "4h",
     "pairs_scanned": 100,
     "pairs_skipped": 0,
-    "last_closed_candle_utc": "2026-12-31T12:00:00Z",
+    "last_closed_candle_utc": "2026-12-31T16:00:00Z",
     "incomplete_candle": false
   },
   "setups": [
@@ -42,7 +42,7 @@
       "sweep_level": 0.1271,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.1317,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -52,7 +52,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "AEROUSDT",
@@ -64,7 +64,7 @@
       "sweep_level": 0.4093,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.4585,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -74,7 +74,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "ALGOUSDT",
@@ -86,7 +86,7 @@
       "sweep_level": 0.1225,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.1229,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -96,7 +96,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "AMPUSDT",
@@ -107,7 +107,7 @@
       "ref_type": "prev_day",
       "sweep_level": 0.00044,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 0.000459,
+      "sweep_extreme": 0.000576,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -130,8 +130,8 @@
       "sweep_level": 154.97,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 157.5,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -140,7 +140,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "APTUSDT",
@@ -152,7 +152,7 @@
       "sweep_level": 0.338,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.3412,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -162,7 +162,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "ARBUSDT",
@@ -174,7 +174,7 @@
       "sweep_level": 0.0988,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.1027,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -184,7 +184,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "ARKMUSDT",
@@ -218,7 +218,7 @@
       "sweep_level": 0.396,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.4062,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -228,7 +228,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "ATOMUSDT",
@@ -240,7 +240,7 @@
       "sweep_level": 0.931,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 1.023,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -250,7 +250,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "AVAXUSDT",
@@ -262,6 +262,28 @@
       "sweep_level": 5.681,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 5.846,
+      "displacement_time": "07:00",
+      "bms_time": null,
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "23:59",
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "side": "long",
+      "status": "near",
+      "ref_high": 0.0526,
+      "ref_low": 0.0439,
+      "ref_type": "prev_day",
+      "sweep_level": 0.0439,
+      "sweep_time_ny": "07:00",
+      "sweep_extreme": 0.0412,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -306,7 +328,7 @@
       "sweep_level": 187.1,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 193.9,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -316,7 +338,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "BIOUSDT",
@@ -328,7 +350,7 @@
       "sweep_level": 0.0148,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.01487,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -338,7 +360,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "BNBUSDT",
@@ -350,7 +372,7 @@
       "sweep_level": 466.0,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 478.8,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -360,7 +382,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "BTCUSDT",
@@ -372,7 +394,7 @@
       "sweep_level": 50150.0,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 51691.63,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -382,7 +404,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "CKBUSDT",
@@ -407,15 +429,15 @@
       "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
     },
     {
-      "symbol": "DASHUSDT",
+      "symbol": "CRCLBUSDT",
       "side": "short",
       "status": "near",
-      "ref_high": 34.82,
-      "ref_low": 28.81,
+      "ref_high": 46.07,
+      "ref_low": 43.05,
       "ref_type": "prev_day",
-      "sweep_level": 34.82,
-      "sweep_time_ny": "19:00",
-      "sweep_extreme": 36.98,
+      "sweep_level": 46.07,
+      "sweep_time_ny": "07:00",
+      "sweep_extreme": 46.08,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -427,6 +449,28 @@
       "rr": 0,
       "valid_until_ny": "23:59",
       "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+    },
+    {
+      "symbol": "DASHUSDT",
+      "side": "short",
+      "status": "near",
+      "ref_high": 34.82,
+      "ref_low": 28.81,
+      "ref_type": "prev_day",
+      "sweep_level": 34.82,
+      "sweep_time_ny": "19:00",
+      "sweep_extreme": 36.98,
+      "displacement_time": "07:00",
+      "bms_time": null,
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "23:59",
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "DOGEUSDT",
@@ -438,7 +482,7 @@
       "sweep_level": 0.04726,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.04839,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -448,7 +492,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "DOTUSDT",
@@ -460,7 +504,7 @@
       "sweep_level": 0.548,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.556,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -470,7 +514,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "EDENUSDT",
@@ -504,7 +548,7 @@
       "sweep_level": 0.069,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.0722,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -514,7 +558,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "ENAUSDT",
@@ -526,7 +570,7 @@
       "sweep_level": 0.1295,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.1335,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -536,7 +580,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "ENJUSDT",
@@ -592,6 +636,28 @@
       "sweep_level": 1603.3,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 1659.9,
+      "displacement_time": "07:00",
+      "bms_time": null,
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "23:59",
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
+    },
+    {
+      "symbol": "FFUSDT",
+      "side": "long",
+      "status": "near",
+      "ref_high": 0.02633,
+      "ref_low": 0.02197,
+      "ref_type": "prev_day",
+      "sweep_level": 0.02197,
+      "sweep_time_ny": "07:00",
+      "sweep_extreme": 0.02193,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -614,7 +680,7 @@
       "sweep_level": 0.4537,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.4658,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -624,7 +690,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "GOOGLBUSDT",
@@ -635,7 +701,7 @@
       "ref_type": "prev_day",
       "sweep_level": 280.29,
       "sweep_time_ny": "23:00",
-      "sweep_extreme": 279.27,
+      "sweep_extreme": 279.01,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -658,8 +724,8 @@
       "sweep_level": 0.699,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.71,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -668,7 +734,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "HBARUSDT",
@@ -680,8 +746,8 @@
       "sweep_level": 0.04572,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.04704,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -690,7 +756,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "HOMEUSDT",
@@ -701,7 +767,7 @@
       "ref_type": "prev_day",
       "sweep_level": 0.01317,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 0.00976,
+      "sweep_extreme": 0.00762,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -723,7 +789,7 @@
       "ref_type": "prev_day",
       "sweep_level": 66.44,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 71.8,
+      "sweep_extreme": 71.88,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -745,8 +811,8 @@
       "ref_type": "prev_day",
       "sweep_level": 1.443,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 1.478,
-      "displacement_time": null,
+      "sweep_extreme": 1.479,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -756,7 +822,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "INJUSDT",
@@ -768,7 +834,7 @@
       "sweep_level": 5.183,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 5.318,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -778,7 +844,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "JSTUSDT",
@@ -789,7 +855,7 @@
       "ref_type": "prev_day",
       "sweep_level": 0.18113,
       "sweep_time_ny": "23:00",
-      "sweep_extreme": 0.17364,
+      "sweep_extreme": 0.17318,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -812,7 +878,7 @@
       "sweep_level": 7.659,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 7.946,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -822,7 +888,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "LTCUSDT",
@@ -833,8 +899,8 @@
       "ref_type": "prev_day",
       "sweep_level": 40.26,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 41.73,
-      "displacement_time": null,
+      "sweep_extreme": 41.8,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -844,7 +910,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "LUNCUSDT",
@@ -922,8 +988,8 @@
       "sweep_level": 0.009618,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.009673,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -932,7 +998,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "MSTRBUSDT",
@@ -965,7 +1031,7 @@
       "ref_type": "prev_day",
       "sweep_level": 695.21,
       "sweep_time_ny": "23:00",
-      "sweep_extreme": 686.18,
+      "sweep_extreme": 683.04,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -987,7 +1053,51 @@
       "ref_type": "prev_day",
       "sweep_level": 2.596,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 2.681,
+      "sweep_extreme": 2.701,
+      "displacement_time": "07:00",
+      "bms_time": null,
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "23:59",
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
+    },
+    {
+      "symbol": "NILUSDT",
+      "side": "short",
+      "status": "near",
+      "ref_high": 0.03447,
+      "ref_low": 0.03232,
+      "ref_type": "prev_day",
+      "sweep_level": 0.03447,
+      "sweep_time_ny": "19:00",
+      "sweep_extreme": 0.03848,
+      "displacement_time": "03:00",
+      "bms_time": null,
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "23:59",
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "side": "long",
+      "status": "near",
+      "ref_high": 141.41,
+      "ref_low": 135.4,
+      "ref_type": "prev_day",
+      "sweep_level": 135.4,
+      "sweep_time_ny": "07:00",
+      "sweep_extreme": 134.77,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1010,8 +1120,8 @@
       "sweep_level": 0.1493,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.1522,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -1020,7 +1130,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "OPUSDT",
@@ -1032,7 +1142,7 @@
       "sweep_level": 0.0666,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.0684,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1042,7 +1152,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "PAXGUSDT",
@@ -1099,6 +1209,28 @@
       "sweep_time_ny": "19:00",
       "sweep_extreme": 4.1e-06,
       "displacement_time": "23:00",
+      "bms_time": "07:00",
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "23:59",
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
+    },
+    {
+      "symbol": "POLUSDT",
+      "side": "short",
+      "status": "near",
+      "ref_high": 0.05782,
+      "ref_low": 0.05365,
+      "ref_type": "prev_day",
+      "sweep_level": 0.05782,
+      "sweep_time_ny": "19:00",
+      "sweep_extreme": 0.05884,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1111,28 +1243,6 @@
       "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
-      "symbol": "POLUSDT",
-      "side": "short",
-      "status": "near",
-      "ref_high": 0.05782,
-      "ref_low": 0.05365,
-      "ref_type": "prev_day",
-      "sweep_level": 0.05782,
-      "sweep_time_ny": "19:00",
-      "sweep_extreme": 0.05884,
-      "displacement_time": null,
-      "bms_time": null,
-      "fvg_low": 0,
-      "fvg_high": 0,
-      "ce": 0,
-      "stop_loss": 0,
-      "take_profit_1": 0,
-      "take_profit_2": 0,
-      "rr": 0,
-      "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
-    },
-    {
       "symbol": "PROVEUSDT",
       "side": "short",
       "status": "near",
@@ -1142,7 +1252,7 @@
       "sweep_level": 0.103,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.1579,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1152,7 +1262,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "PUMPUSDT",
@@ -1163,7 +1273,7 @@
       "ref_type": "prev_day",
       "sweep_level": 0.003605,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 0.003777,
+      "sweep_extreme": 0.003886,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1186,7 +1296,7 @@
       "sweep_level": 116.27,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 118.98,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1196,7 +1306,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "RENDERUSDT",
@@ -1207,8 +1317,8 @@
       "ref_type": "prev_day",
       "sweep_level": 1.014,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 1.034,
-      "displacement_time": null,
+      "sweep_extreme": 1.041,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1218,7 +1328,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "RUNEUSDT",
@@ -1252,8 +1362,8 @@
       "sweep_level": 3.11e-06,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 3.12e-06,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -1262,7 +1372,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "SNDKBUSDT",
@@ -1273,7 +1383,7 @@
       "ref_type": "prev_day",
       "sweep_level": 85.12,
       "sweep_time_ny": "03:00",
-      "sweep_extreme": 84.61,
+      "sweep_extreme": 84.27,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1295,7 +1405,7 @@
       "ref_type": "prev_day",
       "sweep_level": 14.06,
       "sweep_time_ny": "03:00",
-      "sweep_extreme": 13.89,
+      "sweep_extreme": 13.77,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1317,7 +1427,7 @@
       "ref_type": "prev_day",
       "sweep_level": 60.92,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 62.11,
+      "sweep_extreme": 63.07,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1361,7 +1471,7 @@
       "ref_type": "prev_day",
       "sweep_level": 34.62,
       "sweep_time_ny": "23:00",
-      "sweep_extreme": 34.09,
+      "sweep_extreme": 33.86,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1383,7 +1493,7 @@
       "ref_type": "prev_day",
       "sweep_level": 40.81,
       "sweep_time_ny": "23:00",
-      "sweep_extreme": 41.54,
+      "sweep_extreme": 41.77,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1406,7 +1516,7 @@
       "sweep_level": 0.07482,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.08539,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1416,7 +1526,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "SUIUSDT",
@@ -1428,6 +1538,28 @@
       "sweep_level": 0.5663,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.5778,
+      "displacement_time": "07:00",
+      "bms_time": null,
+      "fvg_low": 0,
+      "fvg_high": 0,
+      "ce": 0,
+      "stop_loss": 0,
+      "take_profit_1": 0,
+      "take_profit_2": 0,
+      "rr": 0,
+      "valid_until_ny": "23:59",
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
+    },
+    {
+      "symbol": "TQQQBUSDT",
+      "side": "long",
+      "status": "near",
+      "ref_high": 54.02,
+      "ref_low": 50.9,
+      "ref_type": "prev_day",
+      "sweep_level": 50.9,
+      "sweep_time_ny": "07:00",
+      "sweep_extreme": 49.91,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1450,8 +1582,8 @@
       "sweep_level": 0.778,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.788,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -1460,7 +1592,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "TRXUSDT",
@@ -1516,7 +1648,7 @@
       "sweep_level": 4.97,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 5.059,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1526,7 +1658,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "WBTCUSDT",
@@ -1538,7 +1670,7 @@
       "sweep_level": 50254.62,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 51724.99,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1548,7 +1680,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "WLDUSDT",
@@ -1560,8 +1692,8 @@
       "sweep_level": 0.261,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.2657,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -1570,7 +1702,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "WLFIUSDT",
@@ -1626,8 +1758,8 @@
       "sweep_level": 0.1111,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.1121,
-      "displacement_time": null,
-      "bms_time": null,
+      "displacement_time": "07:00",
+      "bms_time": "07:00",
       "fvg_low": 0,
       "fvg_high": 0,
       "ce": 0,
@@ -1636,7 +1768,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep، displacement و BMS تأیید شد؛ FVG هنوز کامل نیست."
     },
     {
       "symbol": "XPLUSDT",
@@ -1648,7 +1780,7 @@
       "sweep_level": 0.02629,
       "sweep_time_ny": "23:00",
       "sweep_extreme": 0.0264,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1658,7 +1790,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "XRPUSDT",
@@ -1670,7 +1802,7 @@
       "sweep_level": 0.7608,
       "sweep_time_ny": "19:00",
       "sweep_extreme": 0.7775,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1680,7 +1812,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "ZAMAUSDT",
@@ -1736,7 +1868,7 @@
       "sweep_level": 3.892,
       "sweep_time_ny": "23:00",
       "sweep_extreme": 4.076,
-      "displacement_time": null,
+      "displacement_time": "07:00",
       "bms_time": null,
       "fvg_low": 0,
       "fvg_high": 0,
@@ -1746,7 +1878,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
+      "note": "sweep و displacement تأیید شد؛ BMS هنوز کامل نیست."
     },
     {
       "symbol": "ZKPUSDT",
@@ -1779,7 +1911,7 @@
       "ref_type": "prev_day",
       "sweep_level": 0.573,
       "sweep_time_ny": "19:00",
-      "sweep_extreme": 0.607,
+      "sweep_extreme": 0.624,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1793,15 +1925,15 @@
       "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
     },
     {
-      "symbol": "NVDABUSDT",
+      "symbol": "币安人生USDT",
       "side": "long",
-      "status": "approach",
-      "ref_high": 141.41,
-      "ref_low": 135.4,
+      "status": "near",
+      "ref_high": 0.6248,
+      "ref_low": 0.573,
       "ref_type": "prev_day",
-      "sweep_level": 0,
-      "sweep_time_ny": null,
-      "sweep_extreme": 0,
+      "sweep_level": 0.573,
+      "sweep_time_ny": "07:00",
+      "sweep_extreme": 0.5709,
       "displacement_time": null,
       "bms_time": null,
       "fvg_low": 0,
@@ -1812,29 +1944,7 @@
       "take_profit_2": 0,
       "rr": 0,
       "valid_until_ny": "23:59",
-      "note": "قیمت به کف مرجع نزدیک است ولی هنوز sweep نشده؛ ستاپ مقدماتی است."
-    },
-    {
-      "symbol": "TQQQBUSDT",
-      "side": "long",
-      "status": "approach",
-      "ref_high": 54.02,
-      "ref_low": 50.9,
-      "ref_type": "prev_day",
-      "sweep_level": 0,
-      "sweep_time_ny": null,
-      "sweep_extreme": 0,
-      "displacement_time": null,
-      "bms_time": null,
-      "fvg_low": 0,
-      "fvg_high": 0,
-      "ce": 0,
-      "stop_loss": 0,
-      "take_profit_1": 0,
-      "take_profit_2": 0,
-      "rr": 0,
-      "valid_until_ny": "23:59",
-      "note": "قیمت به کف مرجع نزدیک است ولی هنوز sweep نشده؛ ستاپ مقدماتی است."
+      "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
     }
   ],
   "disclaimer": "بازار مالی ریسک دارد و قطعیت نیست؛ این فقط یک سیگنال است و مسولیت استفاده از آن بدون تحلیل شخصی بعهده خود شماست"

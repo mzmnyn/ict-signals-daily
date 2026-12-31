@@ -80,18 +80,18 @@
       "file": "results/2026-12-31_signals_4h.json",
       "meta": {
         "date": "2026-12-31",
-        "time_utc": "2026-12-31T15:05:44Z",
+        "time_utc": "2026-12-31T16:00:30Z",
         "timezone": "America/New_York",
         "timeframe": "4h",
         "pairs_scanned": 100,
         "pairs_skipped": 0,
-        "last_closed_candle_utc": "2026-12-31T12:00:00Z",
+        "last_closed_candle_utc": "2026-12-31T16:00:00Z",
         "incomplete_candle": false
       },
       "counts": {
         "valid": 0,
-        "near": 81,
-        "approach": 2
+        "near": 88,
+        "approach": 0
       },
       "valid_setups": [],
       "near": [
@@ -144,6 +144,10 @@
           "side": "short"
         },
         {
+          "symbol": "AVNTUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "BARDUSDT",
           "side": "short"
         },
@@ -165,6 +169,10 @@
         },
         {
           "symbol": "CKBUSDT",
+          "side": "short"
+        },
+        {
+          "symbol": "CRCLBUSDT",
           "side": "short"
         },
         {
@@ -202,6 +210,10 @@
         {
           "symbol": "ETHUSDT",
           "side": "short"
+        },
+        {
+          "symbol": "FFUSDT",
+          "side": "long"
         },
         {
           "symbol": "FILUSDT",
@@ -274,6 +286,14 @@
         {
           "symbol": "NEARUSDT",
           "side": "short"
+        },
+        {
+          "symbol": "NILUSDT",
+          "side": "short"
+        },
+        {
+          "symbol": "NVDABUSDT",
+          "side": "long"
         },
         {
           "symbol": "ONDOUSDT",
@@ -356,6 +376,10 @@
           "side": "short"
         },
         {
+          "symbol": "TQQQBUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "TRUMPUSDT",
           "side": "short"
         },
@@ -418,18 +442,13 @@
         {
           "symbol": "ZROUSDT",
           "side": "short"
-        }
-      ],
-      "approach": [
-        {
-          "symbol": "NVDABUSDT",
-          "side": "long"
         },
         {
-          "symbol": "TQQQBUSDT",
+          "symbol": "币安人生USDT",
           "side": "long"
         }
-      ]
+      ],
+      "approach": []
     }
   },
   "disclaimer": "بازار مالی ریسک دارد و قطعیت نیست؛ این فقط یک سیگنال است و مسولیت استفاده از آن بدون تحلیل شخصی بعهده خود شماست"
