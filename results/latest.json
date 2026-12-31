@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T15:02:26Z",
+  "generated_utc": "2026-12-31T15:04:13Z",
   "timezone": "America/New_York",
   "timeframes": {
     "15m": {
@@ -65,7 +65,7 @@
       "file": "results/2026-12-31_signals_4h.json",
       "meta": {
         "date": "2026-12-31",
-        "time_utc": "2026-12-31T15:02:09Z",
+        "time_utc": "2026-12-31T15:04:13Z",
         "timezone": "America/New_York",
         "timeframe": "4h",
         "pairs_scanned": 100,
@@ -1580,28 +1580,6 @@
           "sweep_level": 4.97,
           "sweep_time_ny": "19:00",
           "sweep_extreme": 5.059,
-          "displacement_time": null,
-          "bms_time": null,
-          "fvg_low": 0,
-          "fvg_high": 0,
-          "ce": 0,
-          "stop_loss": 0,
-          "take_profit_1": 0,
-          "take_profit_2": 0,
-          "rr": 0,
-          "valid_until_ny": "23:59",
-          "note": "نقدینگی sweep شد؛ displacement هنوز تأیید نشده است."
-        },
-        {
-          "symbol": "UUSDT",
-          "side": "short",
-          "status": "near",
-          "ref_high": 1.00085,
-          "ref_low": 1.00055,
-          "ref_type": "prev_day",
-          "sweep_level": 1.00085,
-          "sweep_time_ny": "19:00",
-          "sweep_extreme": 1.00105,
           "displacement_time": null,
           "bms_time": null,
           "fvg_low": 0,
