@@ -1,17 +1,17 @@
 {
-  "generated_utc": "2026-12-31T15:45:36Z",
+  "generated_utc": "2026-12-31T16:00:30Z",
   "timezone": "America/New_York",
   "timeframes": {
     "15m": {
       "file": "results/2026-12-31_signals_15m.json",
       "meta": {
         "date": "2026-12-31",
-        "time_utc": "2026-12-31T15:45:36Z",
+        "time_utc": "2026-12-31T16:00:30Z",
         "timezone": "America/New_York",
         "timeframe": "15m",
         "pairs_scanned": 15,
         "pairs_skipped": 0,
-        "last_closed_candle_utc": "2026-12-31T15:45:00Z",
+        "last_closed_candle_utc": "2026-12-31T16:00:00Z",
         "incomplete_candle": false
       },
       "counts": {
@@ -42,6 +42,10 @@
           "side": "long"
         },
         {
+          "symbol": "HYPEUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "NEARUSDT",
           "side": "long"
         },
@@ -51,10 +55,6 @@
         },
         {
           "symbol": "SOLUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "SOXLBUSDT",
           "side": "long"
         },
         {
