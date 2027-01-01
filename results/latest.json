@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T08:00:37Z",
+  "generated_utc": "2027-01-01T12:00:30Z",
   "timezone": "America/New_York",
   "timeframes": {
     "15m": {
@@ -80,18 +80,18 @@
       "file": "results/2027-01-01_signals_4h.json",
       "meta": {
         "date": "2027-01-01",
-        "time_utc": "2027-01-01T08:00:37Z",
+        "time_utc": "2027-01-01T12:00:30Z",
         "timezone": "America/New_York",
         "timeframe": "4h",
         "pairs_scanned": 100,
         "pairs_skipped": 0,
-        "last_closed_candle_utc": "2027-01-01T08:00:00Z",
+        "last_closed_candle_utc": "2027-01-01T12:00:00Z",
         "incomplete_candle": false
       },
       "counts": {
         "valid": 0,
-        "near": 23,
-        "approach": 0
+        "near": 32,
+        "approach": 1
       },
       "valid_setups": [],
       "near": [
@@ -109,6 +109,10 @@
         },
         {
           "symbol": "CETUSUSDT",
+          "side": "short"
+        },
+        {
+          "symbol": "CHIPUSDT",
           "side": "short"
         },
         {
@@ -130,6 +134,18 @@
         {
           "symbol": "HBARUSDT",
           "side": "long"
+        },
+        {
+          "symbol": "HEMIUSDT",
+          "side": "short"
+        },
+        {
+          "symbol": "HUMAUSDT",
+          "side": "short"
+        },
+        {
+          "symbol": "HYPEUSDT",
+          "side": "short"
         },
         {
           "symbol": "INJUSDT",
@@ -156,6 +172,14 @@
           "side": "long"
         },
         {
+          "symbol": "PLUMEUSDT",
+          "side": "long"
+        },
+        {
+          "symbol": "POLUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "REDUSDT",
           "side": "long"
         },
@@ -176,6 +200,14 @@
           "side": "long"
         },
         {
+          "symbol": "TIAUSDT",
+          "side": "short"
+        },
+        {
+          "symbol": "TRXUSDT",
+          "side": "short"
+        },
+        {
           "symbol": "TSLABUSDT",
           "side": "short"
         },
@@ -184,11 +216,20 @@
           "side": "long"
         },
         {
+          "symbol": "WINUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "ZROUSDT",
           "side": "long"
         }
       ],
-      "approach": []
+      "approach": [
+        {
+          "symbol": "TAOUSDT",
+          "side": "long"
+        }
+      ]
     }
   },
   "disclaimer": "بازار مالی ریسک دارد و قطعیت نیست؛ این فقط یک سیگنال است و مسولیت استفاده از آن بدون تحلیل شخصی بعهده خود شماست"
