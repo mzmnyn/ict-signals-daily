@@ -1,28 +1,32 @@
 {
-  "generated_utc": "2027-01-01T15:45:39Z",
+  "generated_utc": "2027-01-01T16:00:35Z",
   "timezone": "America/New_York",
   "timeframes": {
     "15m": {
       "file": "results/2027-01-01_signals_15m.json",
       "meta": {
         "date": "2027-01-01",
-        "time_utc": "2027-01-01T15:45:39Z",
+        "time_utc": "2027-01-01T16:00:35Z",
         "timezone": "America/New_York",
         "timeframe": "15m",
         "pairs_scanned": 15,
         "pairs_skipped": 0,
-        "last_closed_candle_utc": "2027-01-01T15:45:00Z",
+        "last_closed_candle_utc": "2027-01-01T16:00:00Z",
         "incomplete_candle": false
       },
       "counts": {
         "valid": 0,
-        "near": 3,
-        "approach": 1
+        "near": 5,
+        "approach": 0
       },
       "valid_setups": [],
       "near": [
         {
           "symbol": "BANANAUSDT",
+          "side": "long"
+        },
+        {
+          "symbol": "ENAUSDT",
           "side": "long"
         },
         {
@@ -32,14 +36,13 @@
         {
           "symbol": "NEARUSDT",
           "side": "short"
+        },
+        {
+          "symbol": "STRKUSDT",
+          "side": "short"
         }
       ],
-      "approach": [
-        {
-          "symbol": "ENAUSDT",
-          "side": "long"
-        }
-      ]
+      "approach": []
     },
     "4h": {
       "file": "results/2027-01-01_signals_4h.json",
