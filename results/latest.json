@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T20:00:30Z",
+  "generated_utc": "2027-01-01T00:00:32Z",
   "timezone": "America/New_York",
   "timeframes": {
     "15m": {
@@ -77,417 +77,70 @@
       "approach": []
     },
     "4h": {
-      "file": "results/2026-12-31_signals_4h.json",
+      "file": "results/2027-01-01_signals_4h.json",
       "meta": {
-        "date": "2026-12-31",
-        "time_utc": "2026-12-31T20:00:30Z",
+        "date": "2027-01-01",
+        "time_utc": "2027-01-01T00:00:32Z",
         "timezone": "America/New_York",
         "timeframe": "4h",
         "pairs_scanned": 100,
         "pairs_skipped": 0,
-        "last_closed_candle_utc": "2026-12-31T20:00:00Z",
+        "last_closed_candle_utc": "2027-01-01T00:00:00Z",
         "incomplete_candle": false
       },
       "counts": {
-        "valid": 1,
-        "near": 92,
-        "approach": 0
+        "valid": 0,
+        "near": 0,
+        "approach": 11
       },
-      "valid_setups": [
-        {
-          "symbol": "PEPEUSDT",
-          "side": "short",
-          "status": "valid",
-          "ref_high": 3.99e-06,
-          "ref_low": 3.75e-06,
-          "ref_type": "prev_day",
-          "sweep_level": 3.99e-06,
-          "sweep_time_ny": "19:00",
-          "sweep_extreme": 4.1e-06,
-          "displacement_time": "23:00",
-          "bms_time": "07:00",
-          "fvg_low": 3.79e-06,
-          "fvg_high": 3.86e-06,
-          "ce": 3.82e-06,
-          "stop_loss": 4.1e-06,
-          "take_profit_1": 3.81e-06,
-          "take_profit_2": 3.79e-06,
-          "rr": 0.04,
-          "valid_until_ny": "23:59",
-          "note": "همه شرایط روی کندل‌های بسته تأیید شد (sweep + displacement + BMS + FVG)؛ ورود روی CE و rr بر مبنای TP1 است."
-        }
-      ],
-      "near": [
-        {
-          "symbol": "AAVEUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ADAUSDT",
-          "side": "short"
-        },
+      "valid_setups": [],
+      "near": [],
+      "approach": [
         {
           "symbol": "AEROUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ALGOUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "AMPUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ANTBUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "APTUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ARBUSDT",
-          "side": "short"
+          "side": "long"
         },
         {
           "symbol": "ARKMUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ASTERUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ATOMUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "AVAXUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "AVNTUSDT",
           "side": "long"
-        },
-        {
-          "symbol": "BCHUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "BIOUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "BMNRBUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "BNBUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "BTCUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "CKBUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "CRCLBUSDT",
-          "side": "short"
         },
         {
           "symbol": "DASHUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "DOGEUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "DOTUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "EDENUSDT",
           "side": "long"
-        },
-        {
-          "symbol": "EIGENUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ENAUSDT",
-          "side": "short"
         },
         {
           "symbol": "ENJUSDT",
-          "side": "short"
+          "side": "long"
         },
         {
           "symbol": "ETHFIUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ETHUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "FFUSDT",
           "side": "long"
         },
         {
-          "symbol": "FILUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "GOOGLBUSDT",
+          "symbol": "FETUSDT",
           "side": "long"
         },
         {
-          "symbol": "GRAMUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "HBARUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "HOMEUSDT",
+          "symbol": "MUBUSDT",
           "side": "long"
-        },
-        {
-          "symbol": "HYPEUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ICPUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "INJUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "JSTUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "KORUBUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "LINKUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "LTCUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "LUNCUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "MINAUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "MMTUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "MONUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "MSTRBUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "MUBARAKUSDT",
-          "side": "short"
         },
         {
           "symbol": "NEARUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "NILUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "NVDABUSDT",
           "side": "long"
         },
         {
-          "symbol": "ONDOUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "OPUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "PAXGUSDT",
+          "symbol": "REDUSDT",
           "side": "long"
         },
         {
-          "symbol": "PENGUUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "POLUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "PROVEUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "PUMPUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "QNTUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "RENDERUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "RUNEUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "SHIBUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "SKYUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "SNDKBUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "SNXXBUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "SOLUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "SOMIUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "SOXLBUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "SOXSBUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "STRKUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "SUIUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "TIAUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "TRUMPUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "TRXUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "TSLABUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "TSTUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "TURBOUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "UNIUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "WBTCUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "WLDUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "WLFIUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "XAUTUSDT",
-          "side": "long"
-        },
-        {
-          "symbol": "XLMUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "XPLUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "XRPUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ZAMAUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ZECUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ZENUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "ZKPUSDT",
+          "symbol": "SPCXBUSDT",
           "side": "short"
         },
         {
           "symbol": "ZROUSDT",
-          "side": "short"
-        },
-        {
-          "symbol": "币安人生USDT",
           "side": "long"
-        },
-        {
-          "symbol": "牛来USDT",
-          "side": "short"
         }
-      ],
-      "approach": []
+      ]
     }
   },
   "disclaimer": "بازار مالی ریسک دارد و قطعیت نیست؛ این فقط یک سیگنال است و مسولیت استفاده از آن بدون تحلیل شخصی بعهده خود شماست"
