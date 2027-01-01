@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T04:00:35Z",
+  "generated_utc": "2027-01-01T08:00:37Z",
   "timezone": "America/New_York",
   "timeframes": {
     "15m": {
@@ -80,18 +80,18 @@
       "file": "results/2027-01-01_signals_4h.json",
       "meta": {
         "date": "2027-01-01",
-        "time_utc": "2027-01-01T04:00:35Z",
+        "time_utc": "2027-01-01T08:00:37Z",
         "timezone": "America/New_York",
         "timeframe": "4h",
         "pairs_scanned": 100,
         "pairs_skipped": 0,
-        "last_closed_candle_utc": "2027-01-01T04:00:00Z",
+        "last_closed_candle_utc": "2027-01-01T08:00:00Z",
         "incomplete_candle": false
       },
       "counts": {
         "valid": 0,
-        "near": 17,
-        "approach": 1
+        "near": 23,
+        "approach": 0
       },
       "valid_setups": [],
       "near": [
@@ -104,6 +104,10 @@
           "side": "short"
         },
         {
+          "symbol": "BICOUSDT",
+          "side": "short"
+        },
+        {
           "symbol": "CETUSUSDT",
           "side": "short"
         },
@@ -112,8 +116,16 @@
           "side": "long"
         },
         {
+          "symbol": "ENAUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "ENJUSDT",
           "side": "long"
+        },
+        {
+          "symbol": "FFUSDT",
+          "side": "short"
         },
         {
           "symbol": "HBARUSDT",
@@ -132,6 +144,10 @@
           "side": "short"
         },
         {
+          "symbol": "LTCUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "MUBUSDT",
           "side": "long"
         },
@@ -148,11 +164,11 @@
           "side": "long"
         },
         {
-          "symbol": "RUNEUSDT",
-          "side": "long"
+          "symbol": "SPCXBUSDT",
+          "side": "short"
         },
         {
-          "symbol": "SPCXBUSDT",
+          "symbol": "SPELLUSDT",
           "side": "short"
         },
         {
@@ -160,16 +176,19 @@
           "side": "long"
         },
         {
+          "symbol": "TSLABUSDT",
+          "side": "short"
+        },
+        {
+          "symbol": "TSTUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "ZROUSDT",
           "side": "long"
         }
       ],
-      "approach": [
-        {
-          "symbol": "LTCUSDT",
-          "side": "long"
-        }
-      ]
+      "approach": []
     }
   },
   "disclaimer": "بازار مالی ریسک دارد و قطعیت نیست؛ این فقط یک سیگنال است و مسولیت استفاده از آن بدون تحلیل شخصی بعهده خود شماست"
