@@ -15,10 +15,10 @@
 
 ## تایم‌فریم 4h — `results/2027-01-01_signals_4h.json`
 - **تاریخ:** 2027-01-01 | **جفت‌های بررسی‌شده:** 100 | **ردشده:** 0
-- **Valid:** 0 | **Near:** 32 | **Approach:** 1
+- **Valid:** 0 | **Near:** 37 | **Approach:** 0
 - **Valid:** هیچ ستاپ validی تأیید نشد.
-- **Near:** AEROUSDT (long)، BANANAUSDT (short)، BICOUSDT (short)، CETUSUSDT (short)، CHIPUSDT (short)، DASHUSDT (long)، ENAUSDT (long)، ENJUSDT (long)، FFUSDT (short)، HBARUSDT (long)، HEMIUSDT (short)، HUMAUSDT (short)، HYPEUSDT (short)، INJUSDT (long)، JSTUSDT (long)، KMNOUSDT (short)، LTCUSDT (long)، MUBUSDT (long)، NEARUSDT (long)، PLUMEUSDT (long)، POLUSDT (long)، REDUSDT (long)، RENDERUSDT (long)، SPCXBUSDT (short)، SPELLUSDT (short)، SUSDT (long)، TIAUSDT (short)، TRXUSDT (short)، TSLABUSDT (short)، TSTUSDT (long)، WINUSDT (long)، ZROUSDT (long)
-- **Approach:** TAOUSDT (long)
+- **Near:** 1000CATUSDT (short)، AEROUSDT (long)، ANTBUSDT (long)، BANANAUSDT (short)، BICOUSDT (short)، BTCUSDT (long)، CETUSUSDT (short)، CHIPUSDT (short)، DASHUSDT (long)، ENAUSDT (long)، ENJUSDT (long)، FFUSDT (short)، HBARUSDT (long)، HEMIUSDT (short)، HUMAUSDT (short)، HYPEUSDT (short)، INJUSDT (long)، JSTUSDT (long)، LINEAUSDT (short)، LTCUSDT (long)، NEARUSDT (long)، PEPEUSDT (long)، PLUMEUSDT (long)، POLUSDT (long)، PUMPUSDT (short)، REDUSDT (long)، RENDERUSDT (long)، SPCXBUSDT (short)، SPELLUSDT (short)، SUSDT (long)، TIAUSDT (short)، TLMUSDT (short)، TRXUSDT (short)، TSLABUSDT (short)، TSTUSDT (long)، WINUSDT (long)، ZROUSDT (long)
+- **Approach:** —
 
 ## سلب مسئولیت
 بازار مالی ریسک دارد و قطعیت نیست؛ این فقط یک سیگنال است و مسولیت استفاده از آن بدون تحلیل شخصی بعهده خود شماست
