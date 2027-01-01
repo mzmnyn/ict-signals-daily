@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T00:00:32Z",
+  "generated_utc": "2027-01-01T04:00:35Z",
   "timezone": "America/New_York",
   "timeframes": {
     "15m": {
@@ -80,29 +80,32 @@
       "file": "results/2027-01-01_signals_4h.json",
       "meta": {
         "date": "2027-01-01",
-        "time_utc": "2027-01-01T00:00:32Z",
+        "time_utc": "2027-01-01T04:00:35Z",
         "timezone": "America/New_York",
         "timeframe": "4h",
         "pairs_scanned": 100,
         "pairs_skipped": 0,
-        "last_closed_candle_utc": "2027-01-01T00:00:00Z",
+        "last_closed_candle_utc": "2027-01-01T04:00:00Z",
         "incomplete_candle": false
       },
       "counts": {
         "valid": 0,
-        "near": 0,
-        "approach": 11
+        "near": 17,
+        "approach": 1
       },
       "valid_setups": [],
-      "near": [],
-      "approach": [
+      "near": [
         {
           "symbol": "AEROUSDT",
           "side": "long"
         },
         {
-          "symbol": "ARKMUSDT",
-          "side": "long"
+          "symbol": "BANANAUSDT",
+          "side": "short"
+        },
+        {
+          "symbol": "CETUSUSDT",
+          "side": "short"
         },
         {
           "symbol": "DASHUSDT",
@@ -113,12 +116,20 @@
           "side": "long"
         },
         {
-          "symbol": "ETHFIUSDT",
+          "symbol": "HBARUSDT",
           "side": "long"
         },
         {
-          "symbol": "FETUSDT",
+          "symbol": "INJUSDT",
           "side": "long"
+        },
+        {
+          "symbol": "JSTUSDT",
+          "side": "long"
+        },
+        {
+          "symbol": "KMNOUSDT",
+          "side": "short"
         },
         {
           "symbol": "MUBUSDT",
@@ -133,11 +144,29 @@
           "side": "long"
         },
         {
+          "symbol": "RENDERUSDT",
+          "side": "long"
+        },
+        {
+          "symbol": "RUNEUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "SPCXBUSDT",
           "side": "short"
         },
         {
+          "symbol": "SUSDT",
+          "side": "long"
+        },
+        {
           "symbol": "ZROUSDT",
+          "side": "long"
+        }
+      ],
+      "approach": [
+        {
+          "symbol": "LTCUSDT",
           "side": "long"
         }
       ]
